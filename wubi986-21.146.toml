@@ -1,0 +1,107 @@
+[[ui.comment_dicts]]
+id = "wubi986_roots"
+label = "五笔986 字根与编码（主词库）"
+path = "wubi986/wubi986.dict.yaml"
+enabled = true
+schemas = ["wubi986", "wubi986_pinyin"]
+
+[[ui.comment_dicts]]
+id = "wubi986_ext_roots"
+label = "五笔986 字根与编码（扩展词库）"
+path = "wubi986/wubi986_ext.dict.yaml"
+enabled = true
+schemas = ["wubi986", "wubi986_pinyin"]
+
+[[ui.comment_dicts]]
+id = "wubi986_wordcode"
+label = "五笔986整词码"
+path = "wubi986/comments/wubi986_wordcode.dict.yaml"
+enabled = true
+schemas = ["wubi986", "wubi986_pinyin"]
+
+[[ui.comment_dicts]]
+id = "zh_cn_combined"
+label = "现代汉语释义（本机）"
+path = "wubi986/comments/zh_cn_combined.dict.yaml"
+enabled = true
+schemas = ["wubi986", "wubi986_pinyin"]
+
+[[ui.comment.templates]]
+id = "wubi986_word_code_vertical"
+name = "五笔986整词编码（竖排）"
+text = "${dict:wubi986_roots}{${dict:wubi986_ext_roots}}"
+desc = "显式取主词库与扩展词库 comment 列的 [ 编码 · 字根 ]，不依赖自动识别与重新加载"
+
+[[ui.comment.templates]]
+id = "wubi986_word_code_horizontal"
+name = "五笔986整词编码（横排）"
+text = "${chaizi_code}{${dict:wubi986_wordcode}}"
+desc = "横排只显示编码：单字取拆字表编码，词语取整词码，不显示字根"
+
+[ui.comment.assign.schema.wubi986]
+default_horizontal = "code_hint"
+default_vertical = "wubi986_word_code_vertical"
+detail_horizontal = "code_hint"
+detail_vertical = "wubi986_word_code_vertical"
+
+[ui.comment.assign.schema.wubi986_pinyin]
+default_horizontal = "code_rev"
+default_vertical = "wubi986_word_code_vertical"
+detail_horizontal = "code_rev"
+detail_vertical = "wubi986_word_code_vertical"
+
+[[ui.tooltip.sections]]
+enabled = true
+label = "完整原文"
+template = "${full_text}"
+each = ""
+promote = ""
+inline = false
+
+[[ui.tooltip.sections]]
+enabled = true
+label = "编码{(${code_source})}"
+template = "${word_code}"
+each = ""
+promote = ""
+inline = false
+
+[[ui.tooltip.sections]]
+enabled = true
+label = "拼音"
+template = "${char}：${readings}"
+each = "han"
+promote = ""
+inline = false
+
+[[ui.tooltip.sections]]
+enabled = false
+label = "拆字"
+template = "${char}：${chaizi}{ [${chaizi_code}]}"
+each = "han"
+promote = ""
+inline = false
+
+[[ui.tooltip.sections]]
+enabled = true
+label = "释义"
+template = "{中：${dict:zh_cn_combined|dict:en_zh}\n}{英：${dict:zh_en}}"
+each = ""
+promote = ""
+inline = false
+
+[[ui.tooltip.sections]]
+enabled = false
+label = "Unicode"
+template = "${char}：${unicode}"
+each = "char"
+promote = ""
+inline = false
+
+[[ui.tooltip.sections]]
+enabled = false
+label = "调试"
+template = "${debug}"
+each = ""
+promote = ""
+inline = false
