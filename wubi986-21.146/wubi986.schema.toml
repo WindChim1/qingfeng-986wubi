@@ -69,7 +69,7 @@ base_order = 4
 [[dictionaries]]
 id = "wubi986_names"
 label = "986 地名专名词库"
-description = "补充常见地名、河流、专名及原扩展生僻字词"
+description = "补充常见地名、河流、人名、专名及原扩展生僻字词"
 path = "wubi986/ext/wubi986_names.dict.yaml"
 type = "rime_codetable"
 default_enabled = true
