@@ -1,0 +1,31 @@
+---
+name: wubi986_names
+version: "1.0"
+columns:
+  - code
+  - text
+  - weight
+  - comment
+...
+amsh	黄栌	1187	[ amsh ·   ]
+dkxv	厑	9	[ dkxv ·  ]
+dwar	成华区	1800	
+fifa	都江堰	1800	
+fify	都江堰市	1800	
+goua	天府新区	1800	
+guar	青羊区	1800	
+gwar	武侯区	1800	
+hfqs	紫坪铺	1800	
+ipia	沱江	1800	
+itds	水利厅	1800	
+itnn	水务局	1800	
+ituk	水利部	1800	
+ldic	黑龙滩	1800	
+oqtn	应急管理局	1800	
+popn	农业农村局	1800	
+qhar	金牛区	1800	
+qiar	锦江区	1800	
+tdgn	生态环境局	1800	
+wnia	人民渠	1800
+gqbu       王多聪    1800
+sbtd         李乔        1800	

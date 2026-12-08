@@ -1,0 +1,36 @@
+[schema]
+id = "wubi986_quick_symbols"
+name = "986快符"
+icon_label = "符"
+version = "1.0"
+author = "恰是东风"
+description = "分号引导的 986 快符表，仿虎码"
+hidden = true
+
+[overlay]
+kind = "special"
+show_all_on_enter = false
+candidate_layout = "follow"
+
+[engine]
+type = "codetable"
+
+[engine.codetable]
+max_code_length = 1
+base_sort = "natural"
+input_chars = "a-z"
+leading_chars = "a-z"
+auto_commit_at_full = true
+auto_commit_min_len = 1
+single_code_input = true
+single_code_complete = true
+z_key_repeat = false
+
+[[dictionaries]]
+id = "wubi986_quick_symbols_main"
+label = "986快符表"
+description = "26 个字母键对应的常用标点"
+path = "wubi986_quick_symbols/symbols.dict.yaml"
+type = "rime_codetable"
+default = true
+base_order = 0

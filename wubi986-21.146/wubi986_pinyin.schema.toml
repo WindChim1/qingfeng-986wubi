@@ -1,0 +1,17 @@
+[schema]
+id = "wubi986_pinyin"
+name = "五笔986拼音混输"
+icon_label = "混"
+version = "21.146"
+author = "吟枫舞墨"
+description = "五笔986优先、拼音补充的混合输入方案"
+
+[engine]
+type = "mixed"
+
+[engine.mixed]
+primary_schema = "wubi986"
+secondary_schema = "pinyin"
+
+[key_actions]
+semicolon = "special:wubi986_quick_symbols"

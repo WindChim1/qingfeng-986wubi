@@ -1,0 +1,94 @@
+[schema]
+id = "wubi986"
+name = "五笔986"
+icon_label = "五"
+version = "21.146"
+author = "吟枫舞墨"
+description = "五笔986版输入方案（码表 v21.146）"
+
+[engine]
+type = "codetable"
+
+[engine.chaizi]
+db_path = "wubi986/wubi986_chaizi.txt"
+font_path = "wubi986/986WB-BMP.otf"
+font_family = "986WB-BMP"
+
+[engine.codetable]
+max_code_length = 4
+base_sort = "weight"
+input_chars = "a-z"
+leading_chars = "a-z"
+z_key_repeat = true
+
+[[dictionaries]]
+id = "wubi986_main"
+label = "986五笔主词库"
+description = "986 五笔单字与词组码表 v21.146"
+path = "wubi986/wubi986.dict.yaml"
+type = "rime_codetable"
+default = true
+base_order = 0
+
+[[dictionaries]]
+id = "wubi986_daily"
+label = "986 日常高频词库"
+description = "补充日常生活、常用短语及原扩展词条"
+path = "wubi986/ext/wubi986_daily.dict.yaml"
+type = "rime_codetable"
+default_enabled = true
+base_order = 1
+
+[[dictionaries]]
+id = "wubi986_network"
+label = "986 网络聊天词库"
+description = "补充网络表达、聊天短语与常见口语（含原哈哈哈词条）"
+path = "wubi986/ext/wubi986_network.dict.yaml"
+type = "rime_codetable"
+default_enabled = true
+base_order = 2
+
+[[dictionaries]]
+id = "wubi986_ai_it"
+label = "986 AI 与计算机词库"
+description = "补充人工智能、软件开发与计算机技术词汇"
+path = "wubi986/ext/wubi986_ai_it.dict.yaml"
+type = "rime_codetable"
+default_enabled = true
+base_order = 3
+
+[[dictionaries]]
+id = "wubi986_water"
+label = "986 水利政务词库"
+description = "补充水利、灌区管理与政务办公专业词汇"
+path = "wubi986/ext/wubi986_water.dict.yaml"
+type = "rime_codetable"
+default_enabled = true
+base_order = 4
+
+[[dictionaries]]
+id = "wubi986_names"
+label = "986 地名专名词库"
+description = "补充常见地名、河流、专名及原扩展生僻字词"
+path = "wubi986/ext/wubi986_names.dict.yaml"
+type = "rime_codetable"
+default_enabled = true
+base_order = 5
+
+[encoder]
+max_word_length = 10
+
+[[encoder.rules]]
+length_equal = 2
+formula = "AaAbBaBb"
+
+[[encoder.rules]]
+length_equal = 3
+formula = "AaBaCaCb"
+
+[[encoder.rules]]
+length_in_range = [4, 10]
+formula = "AaBaCaZa"
+
+[key_actions]
+semicolon = "special:wubi986_quick_symbols"
