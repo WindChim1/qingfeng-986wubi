@@ -6,9 +6,93 @@ enabled = true
 schemas = ["wubi986", "wubi986_pinyin"]
 
 [[ui.comment_dicts]]
-id = "wubi986_ext_roots"
-label = "五笔986 字根与编码（扩展词库）"
-path = "wubi986/wubi986_ext.dict.yaml"
+id = "wubi986_daily_roots"
+label = "986 日常高频词库"
+path = "wubi986/ext/wubi986_daily.dict.yaml"
+enabled = true
+schemas = ["wubi986", "wubi986_pinyin"]
+
+[[ui.comment_dicts]]
+id = "wubi986_network_roots"
+label = "986 网络聊天词库"
+path = "wubi986/ext/wubi986_network.dict.yaml"
+enabled = true
+schemas = ["wubi986", "wubi986_pinyin"]
+
+[[ui.comment_dicts]]
+id = "wubi986_ai_it_roots"
+label = "986 AI 与计算机词库"
+path = "wubi986/ext/wubi986_ai_it.dict.yaml"
+enabled = true
+schemas = ["wubi986", "wubi986_pinyin"]
+
+[[ui.comment_dicts]]
+id = "wubi986_water_roots"
+label = "986 水利政务词库"
+path = "wubi986/ext/wubi986_water.dict.yaml"
+enabled = true
+schemas = ["wubi986", "wubi986_pinyin"]
+
+[[ui.comment_dicts]]
+id = "wubi986_names_roots"
+label = "986 地名专名词库"
+path = "wubi986/ext/wubi986_names.dict.yaml"
+enabled = true
+schemas = ["wubi986", "wubi986_pinyin"]
+
+[[ui.comment_dicts]]
+id = "wubi986_finance_roots"
+label = "986 金融财经词库"
+path = "wubi986/ext/wubi986_finance.dict.yaml"
+enabled = true
+schemas = ["wubi986", "wubi986_pinyin"]
+
+[[ui.comment_dicts]]
+id = "wubi986_medical_roots"
+label = "986 医疗健康词库"
+path = "wubi986/ext/wubi986_medical.dict.yaml"
+enabled = true
+schemas = ["wubi986", "wubi986_pinyin"]
+
+[[ui.comment_dicts]]
+id = "wubi986_transport_roots"
+label = "986 出行导航词库"
+path = "wubi986/ext/wubi986_transport.dict.yaml"
+enabled = true
+schemas = ["wubi986", "wubi986_pinyin"]
+
+[[ui.comment_dicts]]
+id = "wubi986_office_roots"
+label = "986 职场办公词库"
+path = "wubi986/ext/wubi986_office.dict.yaml"
+enabled = true
+schemas = ["wubi986", "wubi986_pinyin"]
+
+[[ui.comment_dicts]]
+id = "wubi986_tail_roots"
+label = "986 口语尾巴词库"
+path = "wubi986/ext/wubi986_tail.dict.yaml"
+enabled = true
+schemas = ["wubi986", "wubi986_pinyin"]
+
+[[ui.comment_dicts]]
+id = "wubi986_emoji_roots"
+label = "986 Emoji 表情库"
+path = "wubi986/ext/wubi986_emoji.dict.yaml"
+enabled = true
+schemas = ["wubi986", "wubi986_pinyin"]
+
+[[ui.comment_dicts]]
+id = "wubi986_dialog_roots"
+label = "986 日常对话短语"
+path = "wubi986/ext/wubi986_dialog.dict.yaml"
+enabled = true
+schemas = ["wubi986", "wubi986_pinyin"]
+
+[[ui.comment_dicts]]
+id = "wubi986_idiom_roots"
+label = "986 成语短语"
+path = "wubi986/ext/wubi986_idiom.dict.yaml"
 enabled = true
 schemas = ["wubi986", "wubi986_pinyin"]
 
@@ -29,7 +113,7 @@ schemas = ["wubi986", "wubi986_pinyin"]
 [[ui.comment.templates]]
 id = "wubi986_word_code_vertical"
 name = "五笔986整词编码（竖排）"
-text = "${dict:wubi986_roots}{${dict:wubi986_ext_roots}}"
+text = "${dict:wubi986_roots}{${dict:wubi986_daily_roots}}{${dict:wubi986_network_roots}}{${dict:wubi986_ai_it_roots}}{${dict:wubi986_water_roots}}{${dict:wubi986_names_roots}}{${dict:wubi986_finance_roots}}{${dict:wubi986_medical_roots}}{${dict:wubi986_transport_roots}}{${dict:wubi986_office_roots}}{${dict:wubi986_tail_roots}}{${dict:wubi986_emoji_roots}}{${dict:wubi986_dialog_roots}}{${dict:wubi986_idiom_roots}}"
 desc = "显式取主词库与扩展词库 comment 列的 [ 编码 · 字根 ]，不依赖自动识别与重新加载"
 
 [[ui.comment.templates]]

@@ -1,0 +1,18 @@
+﻿---
+name: wubi986_medical
+version: "1.0"
+columns:
+  - code
+  - text
+  - weight
+  - comment
+...
+cxrk	预约挂号	3000	[ cxrk ·     ]
+awrq	医保报销	3000	[ awrq ·     ]
+awhh	医保卡	3000	[ awhh ·    ]
+owxj	床位费	3000	[ owxj ·    ]
+voax	退烧药	3000	[ voax ·    ]
+ytdf	高血压	3000	[ ytdf ·    ]
+tifw	血常规	3000	[ tifw ·    ]
+wsre	体检报告	3000	[ wsre ·     ]
+nguy	心理咨询	3000	[ nguy ·     ]

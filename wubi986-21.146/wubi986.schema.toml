@@ -75,6 +75,78 @@ type = "rime_codetable"
 default_enabled = true
 base_order = 5
 
+[[dictionaries]]
+id = "wubi986_finance"
+label = "986 金融财经词库"
+description = "补充金融、证券、基金、保险、汇率、央行词汇"
+path = "wubi986/ext/wubi986_finance.dict.yaml"
+type = "rime_codetable"
+default_enabled = true
+base_order = 6
+
+[[dictionaries]]
+id = "wubi986_medical"
+label = "986 医疗健康词库"
+description = "补充医疗、医保、就医、体检、中医药常用词汇"
+path = "wubi986/ext/wubi986_medical.dict.yaml"
+type = "rime_codetable"
+default_enabled = true
+base_order = 7
+
+[[dictionaries]]
+id = "wubi986_transport"
+label = "986 出行导航词库"
+description = "补充出行、导航、交通、停车、加油常用词汇"
+path = "wubi986/ext/wubi986_transport.dict.yaml"
+type = "rime_codetable"
+default_enabled = true
+base_order = 8
+
+[[dictionaries]]
+id = "wubi986_office"
+label = "986 职场办公词库"
+description = "补充职场、办公、流程、会议、项目管理常用词汇"
+path = "wubi986/ext/wubi986_office.dict.yaml"
+type = "rime_codetable"
+default_enabled = true
+base_order = 9
+
+[[dictionaries]]
+id = "wubi986_tail"
+label = "986 口语尾巴词库"
+description = "补充感谢、回应、疑问、感叹、问候等日常口语短句"
+path = "wubi986/ext/wubi986_tail.dict.yaml"
+type = "rime_codetable"
+default_enabled = true
+base_order = 10
+
+[[dictionaries]]
+id = "wubi986_emoji"
+label = "986 Emoji 表情库"
+description = "笑脸、手势、爱心、符号、动物、食物、交通等常用 emoji"
+path = "wubi986/ext/wubi986_emoji.dict.yaml"
+type = "rime_codetable"
+default_enabled = true
+base_order = 11
+
+[[dictionaries]]
+id = "wubi986_dialog"
+label = "986 日常对话短语"
+description = "你好吗/我想你了/你在干嘛等高频聊天用语"
+path = "wubi986/ext/wubi986_dialog.dict.yaml"
+type = "rime_codetable"
+default_enabled = true
+base_order = 12
+
+[[dictionaries]]
+id = "wubi986_idiom"
+label = "986 成语短语"
+description = "主词库未覆盖的常见四字成语"
+path = "wubi986/ext/wubi986_idiom.dict.yaml"
+type = "rime_codetable"
+default_enabled = true
+base_order = 13
+
 [encoder]
 max_word_length = 10
 

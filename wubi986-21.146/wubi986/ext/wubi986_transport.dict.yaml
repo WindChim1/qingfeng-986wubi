@@ -1,0 +1,20 @@
+﻿---
+name: wubi986_transport
+version: "1.0"
+columns:
+  - code
+  - text
+  - weight
+  - comment
+...
+ayul	共享单车	3000	[ ayul ·     ]
+mxlg	网约车	3000	[ mxlg ·    ]
+kmlg	顺风车	3000	[ kmlg ·    ]
+fqhh	地铁卡	3000	[ fqhh ·    ]
+gglg	末班车	3000	[ gglg ·    ]
+wseh	登机牌	3000	[ wseh ·    ]
+iuiu	滴滴	3000	[ iuiu ·   ]
+ymtf	高德	3000	[ ymtf ·   ]
+dofl	百度地图	3000	[ dofl ·     ]
+yjso	充电桩	3000	[ yjso ·    ]
+wlxj	停车费	3000	[ wlxj ·    ]

@@ -1,0 +1,16 @@
+﻿---
+name: wubi986_finance
+version: "1.0"
+columns:
+  - code
+  - text
+  - weight
+  - comment
+...
+uuqg	资产负债表	3000	[ uuqg ·      ]
+utuq	北向资金	3000	[ utuq ·     ]
+yjwf	证监会	3000	[ yjwf ·    ]
+wtqf	公积金贷款	3000	[ wtqf ·      ]
+jqxg	基金经理	3000	[ jqxg ·     ]
+wosr	创业板	3000	[ wosr ·    ]
+twsr	科创板	3000	[ twsr ·    ]
