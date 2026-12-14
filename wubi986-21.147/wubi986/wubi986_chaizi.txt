@@ -5368,7 +5368,7 @@
 阋	   	uvq/uvqv
 哓	   	kat/katq
 蒺	   	aut/autd
-磔	   	dql/dqls
+磔	   	dqls
 鳃	   	qgl/qgln
 鹍	   	jxxg
 頫	   	ixdm
@@ -6362,7 +6362,7 @@
 埤	   	frt/frtf
 詻	   	ytkg
 穩	   	tea/tean
-麥	   	swwq
+麥	   	swwt
 袪	   	pufc
 蓥	   	apqf
 甍	   	alpy
@@ -6705,7 +6705,7 @@
 汆	   	tyi/tyiu
 揲	   	rans
 岈	   	mah/maht
-磙	   	duc/duce
+磙	   	duce
 憯	   	naqj
 撢	   	rsjh
 爝	   	oel/oelf
@@ -10782,7 +10782,7 @@
 貱	   	mhcy
 貰	   	anmu
 貯	   	mpsh
-貮	   	gamy
+貮	   	gami
 貭	   	rfmi
 責	  	gmu
 貫	  	xmu
@@ -11791,7 +11791,7 @@
 蝄	   	jmun
 蝃	   	jccc
 蝂	   	jehc
-蝁	   	gjgj
+蝁	   	gjju
 蝀	   	jsjg
 蜽	   	jgmy
 蜼	   	jwyg
@@ -12581,7 +12581,7 @@
 艗	舟  	eiul
 艖	舟  	eiua
 艕	舟  	eiuy
-艔	舟  	eio/eioc
+艔	舟  	eioc
 艓	舟  	eias
 艒	舟  	eijh
 艑	舟  	eiya
@@ -12630,7 +12630,7 @@
 臺	   	fkpf
 臹	   	gcfn
 臸	   	gcff
-臷	   	fag/fagf
+臷	   	fagf
 臶	   	gcfb
 臵	   	gcfk
 臲	   	thsb
@@ -19798,7 +19798,7 @@
 嘡	   	kikf
 嘠	   	kdea
 嘝	   	kqef
-嘜	   	kswq
+嘜	   	kswt
 嘚	   	ktjf
 嘙	   	kihv
 嘗	   	ikxj
@@ -26280,7 +26280,7 @@
 䥎	   	qdfe
 䥏	   	qtrb
 䥐	   	citq
-䥑	   	qswq
+䥑	   	qswt
 䥒	   	xkjq
 䥓	   	qjwf
 䥔	   	qsoy
@@ -26488,7 +26488,7 @@
 䨨	   	ftnp
 䨩	   	fpyh
 䨪	   	ffjf
-䨫	   	fswq
+䨫	   	fswt
 䨬	   	fiss
 䨭	   	ffce
 䨮	   	fdhv
@@ -26873,7 +26873,7 @@
 䮫	   	clvg
 䮬	   	cajd
 䮭	   	cehq
-䮮	   	cswq
+䮮	   	cswt
 䮯	   	cgqt
 䮰	   	cumd
 䮱	   	cgep
@@ -27257,7 +27257,7 @@
 䴸	   	swwb
 䴹	   	swws
 䴺	   	swwk
-䴻	   	tqtq
+䴻	   	tqtt
 䴼	   	swwa
 䴽	   	swwf
 䴾	   	swwa
@@ -27267,7 +27267,7 @@
 䵂	   	swwd
 䵃	   	swww
 䵄	   	swwu
-䵅	   	gqtq
+䵅	   	gqtt
 䵆	   	swwe
 䵇	   	osst
 䵈	   	txts

@@ -2,7 +2,7 @@
 id = "wubi986_pinyin"
 name = "五笔986拼音混输"
 icon_label = "混"
-version = "21.146"
+version = "21.147"
 author = "吟枫舞墨"
 description = "五笔986优先、拼音补充的混合输入方案"
 

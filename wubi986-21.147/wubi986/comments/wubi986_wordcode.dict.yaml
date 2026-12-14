@@ -1,6 +1,6 @@
 ---
 name: wubi986_wordcode
-version: "21.146"
+version: "21.147"
 columns:
   - text
   - comment
@@ -1961,7 +1961,6 @@ columns:
 业精于勤	ooga
 业经	ogxc
 业绩	ogxg
-业者	ogfj
 业障	ogbu
 丛书	wwnn
 丛山	wwmm
@@ -4403,6 +4402,7 @@ columns:
 从天而降	wgdb
 从头	wwud
 从头到尾	wugn
+从头到脚	wuge
 从始至终	wvgx
 从实	wwpu
 从容	wwpw
@@ -5788,6 +5788,7 @@ columns:
 侮辱	wtdf
 侯爵	wnel
 侯爷	wnwr
+侯赛因	wpl/wpld
 侯门	wnuy
 侯门似海	wuwi
 侯马	wncn
@@ -6435,7 +6436,6 @@ columns:
 做出	wdbm
 做到	wdgc
 做功	wdae
-做声	wdfn
 做大	wddd
 做好	wdvb
 做媒	wdva
@@ -7924,6 +7924,7 @@ columns:
 再会	gmwf
 再作冯妇	gwuv
 再创	gmwb
+再去	gmfc
 再好	gmvb
 再好不过	gvif
 再如	gmvk
@@ -8248,6 +8249,7 @@ columns:
 冬麦	tugt
 冯唐	ucov
 冯唐易老，李广难封	uojf
+冰冰凉凉	uuuu
 冰冷	uiuw
 冰冻	uiua
 冰冻三尺	uudn
@@ -10246,7 +10248,6 @@ columns:
 加利福尼亚	etpg
 加剧	eknd
 加力	eken
-加劲	ekca
 加勒比	eax/eaxx
 加压	ekdf
 加厚	ekdj
@@ -10267,6 +10268,7 @@ columns:
 加快	eknn
 加急	ekqv
 加息	ekth
+加戏	ekca
 加成	ekdn
 加拿大	ewd/ewdd
 加持	ekrf
@@ -10903,6 +10905,7 @@ columns:
 十堰	fgfa
 十多	fgqq
 十大	fgdd
+十天半月	fgue
 十字	fgpb
 十字军	fpp/fppl
 十字架	fpe/fpek
@@ -11344,7 +11347,6 @@ columns:
 南城	fmfd
 南大	fmdd
 南天	fmgd
-南头	fmud
 南宁	fmps
 南宁市	fpy/fpym
 南宋	fmps
@@ -11943,6 +11945,7 @@ columns:
 县区	egar
 县城	egfd
 县域	egfa
+县太爷	edw/edwr
 县委	egtv
 县官	egpn
 县尉	egnf
@@ -12791,6 +12794,7 @@ columns:
 古色古香	dqdt
 古董	dgat
 古装	dguf
+古装戏	duc/duca
 古训	dgyk
 古诗	dgyf
 古话	dgyt
@@ -13129,6 +13133,7 @@ columns:
 史略	krlt
 史称	krtq
 史籍	krtd
+史莱姆	kav/kavx
 史观	krcm
 史记	kryn
 史论	kryw
@@ -14826,6 +14831,7 @@ columns:
 唐古拉山	odrm
 唐太宗	odp/odpf
 唐宋	ovps
+唐宗	ovpf
 唐山	ovmm
 唐朝	ovfj
 唐河	ovis
@@ -16277,7 +16283,6 @@ columns:
 坏掉	fgrh
 坏死	fggq
 坏水	fgii
-坏疽	fgue
 坏笑	fgtt
 坏蛋	fgnh
 坏话	fgyt
@@ -18128,6 +18133,7 @@ columns:
 天足	gdlh
 天路	gdlt
 天边	gdep
+天选	gdeq
 天造地设	gefy
 天道	gdut
 天道酬勤	gusa
@@ -19162,7 +19168,7 @@ columns:
 妥善	evuu
 妥处	evth
 妥妥	evev
-妥妥贴贴	eemm
+妥妥帖帖	eemm
 妥帖	evmh
 妥当	eviv
 妨害	vypd
@@ -19898,6 +19904,7 @@ columns:
 孺子牛	bbh/bbht
 孺慕之情	bapn
 孽债	atwg
+孽徒	atth
 孽情	atng
 孽畜	atyx
 孽种	attk
@@ -20097,6 +20104,7 @@ columns:
 宋朝	psfj
 宋江	psia
 宋玉	psgy
+宋祖	pspy
 宋词	psyn
 宋诗	psyf
 宋辽	psbp
@@ -21108,6 +21116,7 @@ columns:
 寻机	vfsm
 寻查	vfsj
 寻根究底	vspo
+寻根问底	vsuo
 寻梦	vfss
 寻欢	vfcq
 寻欢作乐	vcwq
@@ -22051,7 +22060,6 @@ columns:
 山口	mmkk
 山后	mmrg
 山呼海啸	mkik
-山响	mmkt
 山国	mmlg
 山地	mmfb
 山坡	mmfh
@@ -22503,6 +22511,7 @@ columns:
 巨型	anga
 巨大	andd
 巨头	anud
+巨婴	anmm
 巨子	anbb
 巨富	anpg
 巨幅	anmh
@@ -27703,6 +27712,7 @@ columns:
 扩充	royc
 扩军	ropl
 扩印	roqg
+扩围	rolf
 扩增	rofu
 扩大	rodd
 扩容	ropw
@@ -28597,6 +28607,7 @@ columns:
 拉萨	ruab
 拉萨市	ray/raym
 拉账	rumt
+拉踩	rule
 拉车	rulg
 拉过	rufp
 拉近	rurp
@@ -28766,6 +28777,7 @@ columns:
 招惹	rvad
 招手	rvrt
 招抚	rvrf
+招招致命	rrgw
 招揽	rvrj
 招摇	rvre
 招摇撞骗	rrrc
@@ -28951,6 +28963,7 @@ columns:
 拼劲	ruca
 拼命	ruwk
 拼图	rult
+拼多多	rqq/rqqq
 拼字	rupb
 拼尽	runy
 拼成	rudn
@@ -29692,6 +29705,7 @@ columns:
 探寻	rpvf
 探幽	rpmx
 探底	rpoe
+探店	rpoh
 探悉	rpto
 探戈	rpag
 探明	rpje
@@ -30140,6 +30154,7 @@ columns:
 搜集	rvwy
 搞不好	riv/rivb
 搞乱	rytd
+搞事	rygk
 搞到	rygc
 搞垮	ryfd
 搞基	ryjw
@@ -30450,6 +30465,7 @@ columns:
 撤兵	ryrg
 撤军	rypl
 撤出	rybm
+撤单	ryuj
 撤去	ryfc
 撤回	rylk
 撤市	ryym
@@ -31570,7 +31586,6 @@ columns:
 断句	onqk
 断后	onrg
 断喝	onkj
-断垣残壁	ofgn
 断壁	onnk
 断壁残垣	ongf
 断壁颓垣	ontf
@@ -32084,7 +32099,6 @@ columns:
 无济于事	figg
 无涯	fqid
 无源之水	fipi
-无源之水，无本之木	fips
 无烟	fqol
 无烟煤	foo/fooa
 无爱	fqep
@@ -32875,6 +32889,7 @@ columns:
 昭著	jvaf
 昭通	jvce
 昭雪	jvfv
+是不	jgil
 是不是	jij/jijg
 是个	jgwh
 是么	jgtc
@@ -33044,7 +33059,7 @@ columns:
 晦气	jtrn
 晦涩	jtiv
 晨光	jdiq
-晨光熹微	jift
+晨光曦微	jijt
 晨报	jdrb
 晨昏	jdej
 晨星	jdjt
@@ -33433,7 +33448,6 @@ columns:
 更有甚者	gejf
 更正	gjgh
 更甚	gjjw
-更生	gjtg
 更番	gjto
 更糟	gjoc
 更紧	gjjc
@@ -33677,6 +33691,7 @@ columns:
 有害无益	epfu
 有家	elpg
 有容乃大	epbd
+有山有水	emei
 有幸	elfu
 有序	eloc
 有底	eloe
@@ -33720,6 +33735,7 @@ columns:
 有旧	elhj
 有时	eljf
 有时候	ejw/ejwh
+有朋	elee
 有望	elyn
 有朝一日	efgj
 有期	eljw
@@ -36428,6 +36444,7 @@ columns:
 死区	gqar
 死去	gqfc
 死去活来	gfig
+死叉	gqcy
 死后	gqrg
 死命	gqwk
 死囚	gqlw
@@ -37311,6 +37328,7 @@ columns:
 汉族	icyt
 汉服	iceb
 汉朝	icfj
+汉武	icga
 汉民	icne
 汉江	icia
 汉白玉	irg/irgy
@@ -37417,6 +37435,7 @@ columns:
 汤池	inib
 汤泉	inri
 汤碗	indp
+汤粉	inow
 汤药	inax
 汤里来，水里去	ijgf
 汤锅	inqk
@@ -39638,7 +39657,6 @@ columns:
 滤纸	ihxe
 滤网	ihmr
 滤色	ihqc
-滤色镜	iqq/iqqu
 滤芯	ihan
 滤镜	ihqu
 滥交	ijur
@@ -40772,6 +40790,7 @@ columns:
 煮沸	fjix
 煮熟	fjyb
 煮粥	fjxo
+煮肉	fjmw
 煮菜	fjae
 煮豆燃萁	fgoa
 煮食	fjwy
@@ -40970,6 +40989,7 @@ columns:
 爱岗	epmm
 爱岗敬业	emao
 爱巢	epvj
+爱徒	epth
 爱德华	etw/etwx
 爱心	epny
 爱怜	epnw
@@ -42537,6 +42557,7 @@ columns:
 用钱	etqg
 用错	etqa
 用餐	ethq
+用饭	etqn
 甩出	enbm
 甩动	enfc
 甩卖	enfn
@@ -45102,6 +45123,8 @@ columns:
 硅脂	dfex
 硅藻	dfai
 硅谷	dfww
+硌牙	dtah
+硌脚	dtef
 硒鼓	dsfk
 硕士	ddfg
 硕大	dddd
@@ -46002,6 +46025,7 @@ columns:
 秦汉	dwic
 秦淮	dwiw
 秦淮河	dii/diis
+秦皇	dwrg
 秦皇岛	drc/drcm
 秦篆	dwtx
 秦腔	dwep
@@ -46284,6 +46308,7 @@ columns:
 穷途末路	pwgl
 穷酸	pwsg
 穷鬼	pwrq
+穹庐	pwoy
 穹顶	pwsd
 空中	pwkh
 空中楼阁	pksu
@@ -47056,6 +47081,7 @@ columns:
 算作	thwt
 算准	thuw
 算出	thbm
+算力	then
 算卦	thff
 算命	thwk
 算啥	thkw
@@ -47847,6 +47873,7 @@ columns:
 约好	xqvb
 约定	xqpg
 约定俗成	xpwd
+约战	xqhk
 约摸	xqra
 约数	xqov
 约旦	xqjg
@@ -48896,6 +48923,7 @@ columns:
 缩编	xpxy
 缩聚	xpbc
 缩进	xpfj
+缩量	xpjg
 缫丝	xvxx
 缭乱	xdtd
 缭绕	xdxa
@@ -49618,6 +49646,7 @@ columns:
 老花镜	faq/faqu
 老茧	fxaj
 老虎	fxhm
+老街	fxtf
 老表	fxge
 老话	fxyt
 老说	fxyu
@@ -50101,6 +50130,7 @@ columns:
 肝炎	efoo
 肝病	efug
 肝癌	efuk
+肝硬化	edw/edwx
 肝肠寸断	eefo
 肝肾	efjc
 肝胃	efle
@@ -50934,7 +50964,6 @@ columns:
 自创	thwb
 自刭	thca
 自制	thrm
-自力	then
 自力更生	tegt
 自办	thew
 自动	thfc
@@ -52761,7 +52790,6 @@ columns:
 藕粉	adow
 藕臂	adnk
 藕色	adqc
-藕荷	adaw
 藤条	aets
 藤椅	aesd
 藤甲	aelh
@@ -52877,6 +52905,7 @@ columns:
 虞姬	hkva
 虞美人	huw/huww
 虫卵	jhqu
+虫咬	jhku
 虫子	jhbb
 虫害	jhpd
 虫族	jhyt
@@ -54730,6 +54759,7 @@ columns:
 词不达意	yidu
 词义	ynyr
 词儿	ynqt
+词元	ynfq
 词典	ynma
 词句	ynqk
 词干	ynfg
@@ -55479,6 +55509,7 @@ columns:
 豆蔻	gkap
 豆蔻年华	gatw
 豆角	gkqe
+豆豉	gkgk
 豌豆	gkgk
 豕突狼奔	gpdd
 豚鼠	egvn
@@ -55925,8 +55956,10 @@ columns:
 费尽心机	xnns
 费工	xjaa
 费心	xjny
+费手	xjrt
 费时	xjjf
 费油	xjim
+费牙	xjah
 费率	xjyx
 费用	xjet
 费电	xjjn
@@ -56214,6 +56247,7 @@ columns:
 走为上策	hoht
 走为上计	hohy
 走了	hgbn
+走亲访友	huyd
 走人	hgww
 走位	hgwu
 走低	hgwe
@@ -56317,6 +56351,7 @@ columns:
 赶趟	hfhi
 赶跑	hflq
 赶路	hflt
+赶车	hflg
 赶集	hfwy
 赶鸭子上架	hlbe
 起义	hnyr
@@ -57887,6 +57922,7 @@ columns:
 这里	ypjf
 这间	ypuj
 这项	ypad
+这顿	ypgb
 进京	fjyi
 进价	fjww
 进位	fjwu
@@ -58002,7 +58038,6 @@ columns:
 远观	fqcm
 远走高飞	fhyn
 远足	fqlh
-远过	fqfp
 远迎	fqqb
 远近	fqrp
 远近闻名	fruq
@@ -59037,6 +59072,7 @@ columns:
 邀功	ryae
 邀功请赏	rayi
 邀宠	rypd
+邀战	ryhk
 邀约	ryxq
 邀请	ryyg
 邀请函	ryb/rybi
@@ -59702,6 +59738,7 @@ columns:
 量程	jgtk
 量级	jgxb
 量纲	jgxm
+量能	jgce
 量规	jgfw
 量贩	jgmr
 量身	jgtm
@@ -59712,6 +59749,7 @@ columns:
 金丝猴	qxd/qxdw
 金丝雀	qxi/qxiw
 金丹	qqmy
+金主	qqyg
 金乌	qqtn
 金价	qqww
 金光	qqiq
@@ -59886,6 +59924,7 @@ columns:
 钓饵	qqqn
 钓鱼	qqqg
 钓鱼台	qqc/qqck
+钓鱼岛	qqc/qqcm
 钗横鬓乱	qsdt
 钙化	qgwx
 钙片	qgeh
@@ -61999,6 +62038,7 @@ columns:
 雨具	fghw
 雨刮器	ftk/ftkk
 雨刷	fgnm
+雨前	fgue
 雨势	fgrv
 雨后	fgrg
 雨后春笋	frdt
@@ -62347,7 +62387,7 @@ columns:
 静坐	geww
 静夜	geyw
 静如	gevk
-静如处女，动如脱兔	gvtq
+静如处子，动如脱兔	gvtq
 静安	gepv
 静寂	geph
 静待	getf
@@ -62362,6 +62402,7 @@ columns:
 静立	geuu
 静美	geug
 静脉	geey
+静若处子，动若脱兔	gatq
 静观	gecm
 静观其变	gcjy
 静谧	geyn
@@ -62984,6 +63025,7 @@ columns:
 题名	jgqk
 题型	jgga
 题壁	jgnk
+题外	jgqh
 题外话	jqy/jqyt
 题字	jgpb
 题库	jgol

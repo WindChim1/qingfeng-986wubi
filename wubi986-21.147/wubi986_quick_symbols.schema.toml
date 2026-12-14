@@ -2,7 +2,7 @@
 id = "wubi986_quick_symbols"
 name = "986快符"
 icon_label = "符"
-version = "1.0"
+version = "21.147"
 author = "恰是东风"
 description = "分号引导的 986 快符表，仿虎码"
 hidden = true

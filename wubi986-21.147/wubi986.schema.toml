@@ -2,9 +2,9 @@
 id = "wubi986"
 name = "五笔986"
 icon_label = "五"
-version = "21.146"
+version = "21.147"
 author = "吟枫舞墨"
-description = "五笔986版输入方案（码表 v21.146）"
+description = "五笔986版输入方案（码表 v21.147）"
 
 [engine]
 type = "codetable"
@@ -24,7 +24,7 @@ z_key_repeat = true
 [[dictionaries]]
 id = "wubi986_main"
 label = "986五笔主词库"
-description = "986 五笔单字与词组码表 v21.146"
+description = "986 五笔单字与词组码表 v21.147"
 path = "wubi986/wubi986.dict.yaml"
 type = "rime_codetable"
 default = true
@@ -146,6 +146,16 @@ path = "wubi986/ext/wubi986_idiom.dict.yaml"
 type = "rime_codetable"
 default_enabled = true
 base_order = 13
+
+[[dictionaries]]
+id = "wubi986_tri"
+label = "986 核心三字短语（联想式）"
+description = "做什么/你好吗/我没事等高频三字，同码叠加作为额外候选"
+path = "wubi986/ext/wubi986_tri.dict.yaml"
+type = "rime_codetable"
+default_enabled = true
+base_order = 14
+
 
 [encoder]
 max_word_length = 10
